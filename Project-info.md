@@ -4,6 +4,7 @@ This is a console application to test how to use the MailChimp 3.0 API Batch cal
 
 This is not a complete solution. But, hope it provides an idea on the steps to follow to make use of MailChimp's Batch operation API call.
 
+<li></li>
 Flow of operations (in the case of to get a list of members for a specific mailing list):
 1. Get id of the list which you'd like to get list of its members.
 2. Make a batch operation API request to MailChimp to prepare list members for a specific list id.
