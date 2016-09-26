@@ -14,5 +14,3 @@ NOTE: The best way to check if the operation is finished with no error is to che
 6. Download the file, extract the contents of the gzipped and tared JSON file/s. SharpZipLib provides a library that let's you do this with at ease.
 NOTE: I referred file(s) because, each JSON file contain a maximum of 1000 records. i.e., if you have more than 1000 records, you'll need to read the results from multiple JSON files. To help with this, you can put files into a unique folder.
 7. Now you can deserialize the content of the JSON files and update the CRM's list. Unfortunately, at the time of this publication, the MailChimp API does not provide a way to filter the list members by custom (Merge) fields. Any querying should be done on the client (CRM) side.
-
-1.  Any querying should be done on the client (CRM) side.
